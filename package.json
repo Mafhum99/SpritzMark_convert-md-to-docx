@@ -1,0 +1,22 @@
+{
+  "name": "spritzmark",
+  "version": "1.0.0",
+  "description": "A command line tool to convert Markdown files to DOCX format (offline version)",
+  "main": "spritzmark.js",
+  "bin": {
+    "spritzmark": "./spritzmark.js"
+  },
+  "scripts": {
+    "start": "node spritzmark.js"
+  },
+  "keywords": [
+    "markdown",
+    "docx",
+    "converter",
+    "cli",
+    "offline"
+  ],
+  "author": "Andi Almafhum",
+  "license": "GPL-3.0",
+  "dependencies": {}
+}

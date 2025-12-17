@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpritzMark: MD to DOCX Converter </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"></noscript>
+    <!-- Preload Google Fonts for DOCX conversion -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Source+Code+Pro:wght@400&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Source+Code+Pro:wght@400&display=swap"></noscript>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SpritzMark : Markdown to DOCX Converter</h1>
+            <p>Easily convert your Markdown files to Microsoft Word format</p>
+        </header>
+
+        <main>
+            <div class="converter-container">
+                <div class="upload-section">
+                    <h2>Select Markdown Files</h2>
+                    <div class="file-upload-area" id="drop-zone">
+                        <p>Drag & drop your .md files here or click to browse</p>
+                        <input type="file" id="file-input" accept=".md,.markdown" multiple hidden>
+                        <button id="browse-btn">Browse Files</button>
+                    </div>
+                    
+                    <div class="file-list" id="file-list">
+                        <!-- File list will appear here -->
+                    </div>
+                    
+                    <div class="file-info" id="file-info">
+                        <!-- File info will appear here -->
+                    </div>
+                </div>
+                
+
+                
+                <div class="action-section">
+                    <div class="mode-toggle">
+                        <span class="mode-label">Standard</span>
+                        <label class="switch">
+                            <input type="checkbox" id="styling-mode-toggle">
+                            <span class="slider"></span>
+                        </label>
+                        <span class="mode-label">Stylist</span>
+                    </div>
+                    <button id="convert-btn" disabled>Convert to DOCX</button>
+                    <div class="status" id="status"></div>
+                </div>
+                
+                <div class="results-section" id="results-section" style="display: none;">
+                    <h2>Converted Files</h2>
+                    <div class="converted-files-list" id="converted-files-list">
+                        <!-- Converted files will appear here -->
+                    </div>
+                    <div class="download-section">
+                        <button id="download-all-btn" class="download-all-btn">Download All</button>
+                        <button id="new-conversion-btn" class="new-conversion-btn">Start New Conversion</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="Assets/js/marked.min.js"></script>
+    <script src="Assets/js/docx.js"></script>
+    <script src="Assets/js/jszip.min.js"></script>
+    <script src="Assets/js/FileSaver.min.js"></script>
+    <script src="script.js"></script>
+    
+    <footer>
+        <p>Dibuat dengan ❤️ untuk mengubah Markdown polosmu jadi file DOCX profesional | © 2025 - By : Andi Almafhum | ☕ <a href="https://saweria.co/mafhum" class="footer-link" target="_blank">Support</a></p>
+    </footer>
+</body>
+</html>
